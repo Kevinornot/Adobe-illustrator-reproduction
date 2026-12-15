@@ -1,0 +1,12 @@
+interface:
+  display_name: Adobe Illustrator
+  short_description: 根据参考图先写绘图脚本，再启动 Illustrator 绘制、保存并验证可编辑性
+  default_prompt: 请用 $adobe-illustrator 按参考图先生成 JSX 脚本，再调用 Illustrator 绘制分层矢量图，保存为原生
+    AI 并验证可编辑性。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

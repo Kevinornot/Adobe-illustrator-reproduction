@@ -1,0 +1,125 @@
+{
+  "name": "Interface",
+  "width": 360,
+  "height": 200,
+  "layers": [
+    {
+      "name": "水与沉积物",
+      "items": [
+        {
+          "kind": "rect",
+          "box": [
+            10,
+            10,
+            340,
+            105
+          ],
+          "fill": "#E3F1FF"
+        },
+        {
+          "kind": "rect",
+          "box": [
+            10,
+            115,
+            340,
+            75
+          ],
+          "fill": "#CE9969"
+        }
+      ]
+    },
+    {
+      "name": "位点与迁移",
+      "items": [
+        {
+          "kind": "path",
+          "points": [
+            [
+              10,
+              115,
+              10,
+              115,
+              124,
+              108
+            ],
+            [
+              350,
+              115,
+              243,
+              122,
+              350,
+              115
+            ]
+          ],
+          "stroke": "#966537",
+          "width": 1
+        },
+        {
+          "kind": "group",
+          "name": "材料颗粒",
+          "probe": true,
+          "items": [
+            {
+              "kind": "ellipse",
+              "box": [
+                157,
+                102,
+                46,
+                24
+              ],
+              "fill": [
+                "#FFFFFF",
+                "#EACD9F"
+              ],
+              "stroke": "#AB8C61"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                177,
+                99,
+                6,
+                6
+              ],
+              "fill": "#F89918"
+            }
+          ]
+        },
+        {
+          "kind": "arrow",
+          "start": [
+            180,
+            48
+          ],
+          "end": [
+            180,
+            95
+          ],
+          "stroke": "#852D91",
+          "width": 2,
+          "head": 7,
+          "dash": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "文字",
+      "items": [
+        {
+          "kind": "text",
+          "at": [
+            180,
+            35
+          ],
+          "value": "磷酸盐",
+          "font": "MicrosoftYaHei-Bold",
+          "size": 14,
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
